@@ -1,0 +1,10 @@
+# data is downloaded locally, never committed
+data/*
+!data/.gitkeep
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
